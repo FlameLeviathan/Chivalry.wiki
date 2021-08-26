@@ -26,7 +26,7 @@ To pilot the ship, many options exist. See the below page for more details on pi
 
 To rotate the ship, you can use the /rotate command or use the [Helm] sign. Please note: The sign must be placed on the ship. Right clicking and left clicking the sign will rotate the ship in the respective orientation to your click.
 
-Ships can also have Cannons on them! They require you to place a sign on the cannon to ensure that the cannons function properly while on the ship. Failing to place a sign on the cannon could break both the cannon and your ship, so please be careful of this.
+Ships can also have [Cannons](https://github.com/FlameLeviathan/Chivalry/wiki/What-To-Know#cannons) on them! They require you to place a sign on the cannon to ensure that the cannons function properly while on the ship. Failing to place a sign on the cannon could break both the cannon and your ship, so please be careful of this.
 
 Each ship has maximum and minimum blocks required to build them. They also have limits imposed on what blocks can and cannot be on them. For instance, only two chests may be on an Airskiff. Please read over the linked documentation above to ensure you are utilizing your ship to its fullest!
 
