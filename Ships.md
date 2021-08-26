@@ -85,7 +85,8 @@ Just as a ship is able to sink, it can be repaired. <ADD MORE DETAILS>
 
 # Airskiff
 Below is the configuration of an Airskiff
-`name: Airskiff
+`
+name: Airskiff
 maxSize: 900
 minSize: 10
 allowedBlocks:
