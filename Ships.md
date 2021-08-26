@@ -209,7 +209,7 @@ flyblocks:
 ```
 
 # Airship
-Below is the configuration file for Airships:
+Below is the configuration of Airships:
 ```
 name: Airship
 maxSize: 5000
