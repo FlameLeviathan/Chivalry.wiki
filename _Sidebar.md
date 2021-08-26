@@ -6,5 +6,10 @@
 * [What to Know](https://github.com/FlameLeviathan/Chivalry/wiki/What-To-Know)
 
 # Ships
-* [Airskiff](https://github.com/FlameLeviathan/Chivalry/wiki/Ships/Airskiff)
-* [Airship](https://github.com/FlameLeviathan/Chivalry/wiki/Ships/Airship)
+* [Airskiff](https://github.com/FlameLeviathan/Chivalry/wiki/Ships#Airskiff)
+* [Airship](https://github.com/FlameLeviathan/Chivalry/wiki/Ships#Airship)
+
+# Combat
+* [Cannons](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons)
+* [Seiges](https://github.com/FlameLeviathan/Chivalry/wiki/Seiges)
+
