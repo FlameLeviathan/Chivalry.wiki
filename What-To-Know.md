@@ -30,17 +30,42 @@ Ships can also have [Cannons](https://github.com/FlameLeviathan/Chivalry/wiki/Wh
 
 Each ship has maximum and minimum blocks required to build them. They also have limits imposed on what blocks can and cannot be on them. For instance, only two chests may be on an Airskiff. Please read over the linked documentation above to ensure you are utilizing your ship to its fullest!
 
+Each Airship can be sunk if a certain amount of damage is taken. At this point the ship will begin to sink and is unable to be recovered.
+
+Just as a ship is able to sink, it can be repaired. <ADD MORE DETAILS>
+
 These ships are 100% Vanilla and require no mods to use or enjoy. They are powered by the Movecraft plugin. If you wish to explore the plugins and what possibilities could be found by using them on Chivalry, look at the pages above and the officially linked plugin page.
 # Cannons
+Cannons are powerful tools in nearly any scenario. They allow for gunpowder propelled projectiles to attack or defend. These cannons can even be mounted on ships!
 
+There is currently only ONE cannon type - The Classic Cannon. This cannon is able to fire all projectiles listed below and has a max gunpowder capacity of 4. However, the recommended safe amount is 3! More than 4 could risk blowing up your cannon and could damage the surrounding area - including your ship!
+
+Cannons are built using 3 wool (horizontally), a button on each end, and a torch on top.
+![Cannons on a wall - From official spigot page](https://proxy.spigotmc.org/8a89586e3298f1ec7f8fa7855452b22942eb1019?url=https%3A%2F%2Fmedia.forgecdn.net%2Fattachments%2Fthumbnails%2F138%2F389%2F310%2F172%2Fcannons_450.png)
+A cannon must then be bought for 100 Val using /cannons buy and right clicking on the cannon.
+
+Any cannons built on a ship must have a sign placed on them.
+
+Before a cannon can be fired, it must be primed by right clicking it with a stick 10 times. You can then proceed to load gunpowder, and a projectile. Then you must tamp the projectile twice by right clicking the cannon with a stick. To fire you then right click the fuse of the cannon (torch)
+
+Each cannon can only fire one projectile at a time. The projectiles and their information are given below:
+[Canistershot](c)
+[Cannonball](c)
+[Bunker Buster (Hardened Cannonball)](c)
+[Teleporter](c)
+[Cluster Bomb](c)
+[Fireworks](c)
+
+Auto Aiming and firing are possible with cannons, please see the [Official Wiki Page](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons).
+
+Cannons can be right clicked with a clock to allow for [Auto Aiming](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#AutoAiming).
+
+Learn more about cannons at [Official Wiki Page](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons) or at the [Official Spigot Page](https://www.spigotmc.org/resources/cannons.56764/) (Please note that some features from this plugin are disabled for Chivalry)
 
 # Economy
-
 
 # Skills
 
 # Kingdoms
 
-
 # Races
-
