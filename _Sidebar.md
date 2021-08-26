@@ -6,7 +6,7 @@
 * [What to Know](https://github.com/FlameLeviathan/Chivalry/wiki/What-To-Know)
 
 # Ships
-* [OVerview](https://github.com/FlameLeviathan/Chivalry/wiki/Ships)
+* [Overview](https://github.com/FlameLeviathan/Chivalry/wiki/Ships)
 * [Airskiff](https://github.com/FlameLeviathan/Chivalry/wiki/Ships#Airskiff)
 * [Airship](https://github.com/FlameLeviathan/Chivalry/wiki/Ships#Airship)
 
