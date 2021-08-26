@@ -12,7 +12,7 @@ Three blocks wool, 2 buttons on each side of the barrel and a torch, to fire the
 
 Design for a classic cannon with some redstone:
 (Note, Redstone not required for functionality)
-https://media.forgecdn.net/attachments/138/391/2013-03-31_15.28.54.png
+![Classic Cannon with redstone automation](https://media.forgecdn.net/attachments/138/391/2013-03-31_15.28.54.png)
 
 # Operating a cannon
 When you created a cannon you will get a message: "Cannon created". Now you have a fully functional cannon, but what can you do with it?
