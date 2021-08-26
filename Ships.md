@@ -23,7 +23,7 @@ Control signs are signs merged to a craft which affect either the behaviour of t
 <Type Of Craft>
 `
 
-This sign allows a player to pilot a craft by right clicking the sign with an empty hand, rather than typing /pilot <Type of Craft>. The first line of the sign must be the type `name` provided in the .craft file. While this is all that is necessary for the sign to work, it is customary to name the craft and/or the owner
+This sign allows a player to pilot a craft by right clicking the sign with an empty hand, rather than typing /pilot <Type of Craft>. The first line of the sign must be the type `name` of the ship that is constructed or desired. While this is all that is necessary for the sign to work, it is customary to name the craft and/or the owner
 
 ##### Release:
 `
@@ -41,7 +41,7 @@ The command `/release` will also release your ship.
 Cruise: OFF
 `
 
-This sign moves the craft in the direction it is facing by an increment of `cruiseSkipBlocks`, which is configured in the .craft file. This type of movement sign must be placed on a wall, and the craft will move in the direction of the wall that it is placed against. It is recommended to only allow these to move forwards, as it can be used to jump in any direction.
+This sign moves the craft in the direction it is facing by an increment of `cruiseSkipBlocks`. This type of movement sign must be placed on a wall, and the craft will move in the direction of the wall that it is placed against. It is recommended to only allow these to move forwards, as it can be used to jump in any direction.
 
 The command `/cruise` also allows for this and other directional options, instead of using signs. 
 
@@ -64,7 +64,7 @@ Ascend: OFF
 Descend: OFF
 `
 
-Ascend and Descend signs will move a craft vertically by the increment `cruiseSkipBlocks`. However, if a value of `vertCruiseSkipBlocks` is provided in the .craft file, the craft will move by that value instead.
+Ascend and Descend signs will move a craft vertically by the increment `cruiseSkipBlocks`. However, if a value of `vertCruiseSkipBlocks` is provided in the configuration file, the craft will move by that value instead.
 
 
 ##### Relative Move:
@@ -73,7 +73,7 @@ Rmove:
 <x>,<y>,<z>
 `
 
-The second line will specify the movement in the format X,Y,Z where X is the number of blocks to move left (negative) or right (positive), Y is the number of blocks to move down (negative) or up (positive), and Z is the number of blocks to move backwards (negative) or forwards (positive), For example, specifying 1,-2,3 would move the craft 1 block to the left, 2 blocks down, and 3 blocks forwards. The direction of the move is interpreted from the sign's orientation. This sign must be placed on the side of a block. To prevent abuse, this is typically limited by the maxStaticMove setting in the .craft file. Also this sign will not function unless canStaticMove is set to true in the .craft file. Using these signs it is possible to make a craft that can be controlled with no pilot tool.
+The second line will specify the movement in the format X,Y,Z where X is the number of blocks to move left (negative) or right (positive), Y is the number of blocks to move down (negative) or up (positive), and Z is the number of blocks to move backwards (negative) or forwards (positive), For example, specifying 1,-2,3 would move the craft 1 block to the left, 2 blocks down, and 3 blocks forwards. The direction of the move is interpreted from the sign's orientation. This sign must be placed on the side of a block. To prevent abuse, this is typically limited by the maxStaticMove setting. Also this sign will not function unless canStaticMove is set to true in the configuration of the ship type. Using these signs it is possible to make a craft that can be controlled with no pilot tool.
 
 ## Combat
 Ships can also have [Cannons](https://github.com/FlameLeviathan/Chivalry/wiki/What-To-Know#cannons) on them! They require you to place a sign on the cannon to ensure that the cannons function properly while on the ship. Failing to place a sign on the cannon could break both the cannon and your ship, so please be careful of this.
