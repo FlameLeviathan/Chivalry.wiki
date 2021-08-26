@@ -2,7 +2,7 @@
 Airships are the main way to travel in the overworld. They are not too complicated and can take many shapes and forms. The opportunities are endless and open for you to design as you please! This is all achieved through the Movecraft plugin. 
 
 There are currently two options for Airships:
-[Airskiff](#Airskiff)
+[Airskiff](#Airskiff), and
 [Airship](#Airship)
 
 ## Making a ship
