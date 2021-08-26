@@ -83,7 +83,10 @@ Each Airship can be sunk if a certain amount of damage is taken. At this point t
 Just as a ship is able to sink, it can be repaired. <ADD MORE DETAILS>
 
 
-# Airskiff
+
+
+# Ship Types and stats
+## Airskiff
 Below is the configuration of an Airskiff:
 ```
 name: Airskiff
@@ -208,7 +211,7 @@ flyblocks:
         - 1.0
 ```
 
-# Airship
+## Airship
 Below is the configuration of Airships:
 ```
 name: Airship
