@@ -26,7 +26,7 @@ To pilot the ship, many options exist. See the below page for more details on pi
 
 To rotate the ship, you can use the /rotate command or use the [Helm] sign. Please note: The sign must be placed on the ship. Right clicking and left clicking the sign will rotate the ship in the respective orientation to your click.
 
-Ships can also have [Cannons](https://github.com/FlameLeviathan/Chivalry/wiki/What-To-Know#cannons) on them! They require you to place a sign on the cannon to ensure that the cannons function properly while on the ship. Failing to place a sign on the cannon could break both the cannon and your ship, so please be careful of this.
+Ships can also have [Cannons](https://github.com/FlameLeviathan/Chivalry/wiki/What-To-Know#Cannons) on them! They require you to place a sign on the cannon to ensure that the cannons function properly while on the ship. Failing to place a sign on the cannon could break both the cannon and your ship, so please be careful of this.
 
 Each ship has maximum and minimum blocks required to build them. They also have limits imposed on what blocks can and cannot be on them. For instance, only two chests may be on an Airskiff. Please read over the linked documentation above to ensure you are utilizing your ship to its fullest!
 
@@ -49,16 +49,16 @@ Any cannons built on a ship must have a sign placed on them.
 Before a cannon can be fired, it must be primed by right clicking it with a stick 10 times. You can then proceed to load gunpowder, and a projectile. Then you must tamp the projectile twice by right clicking the cannon with a stick. To fire you then right click the fuse of the cannon (torch)
 
 Each cannon can only fire one projectile at a time. The projectiles and their information are given below:
-[Canistershot](c)
-[Cannonball](c)
-[Bunker Buster (Hardened Cannonball)](c)
-[Teleporter](c)
-[Cluster Bomb](c)
-[Fireworks](c)
+[Canistershot](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#Canistershot)
+[Cannonball](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#Cannonball)
+[Bunker Buster (Hardened Cannonball)](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#BunkerBuster)
+[Teleporter](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#Teleporter)
+[Cluster Bomb](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#ClusterBomb)
+[Fireworks](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#Fireworks)
 
 Auto Aiming and firing are possible with cannons, please see the [Official Wiki Page](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons).
 
-Cannons can be right clicked with a clock to allow for [Auto Aiming](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#AutoAiming).
+Cannons can be right clicked with a clock to allow for [Auto Aiming](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#Aiming).
 
 Learn more about cannons at [Official Wiki Page](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons) or at the [Official Spigot Page](https://www.spigotmc.org/resources/cannons.56764/) (Please note that some features from this plugin are disabled for Chivalry)
 
