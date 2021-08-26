@@ -86,6 +86,9 @@ Just as a ship is able to sink, it can be repaired. <ADD MORE DETAILS>
 
 
 # Ship Types and stats
+Each ship has a different name, size minimums and maximums. There are certain blocks that are allowed, and some that are not. You can find all the configuration of available ship types below. 
+
+May this allow you to make the best ship for victory!
 ## Airskiff
 Below is the configuration of an Airskiff:
 ```
