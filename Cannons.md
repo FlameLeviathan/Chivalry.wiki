@@ -44,6 +44,9 @@ What would a cannon be without a projectile?
 ## Classic cannonball: cobblestone
 Most of the player will have more than enough cobblestone, therefore the properties of this cannonball are moderate. It is a very simple projectile which creates a small explosion on impact. Despite the projectile can destroy obsidian, stationary water/laver since it has the superbreaker ability.
 
+## Bunker Buster (Hardened Cannonball): diamond
+This hardened cannonball can penetrate up to 5 blocks before exploding; destroying all the blocks it hits. Great for getting into a tough spot or hitting multiple ships with one shot.
+
 ## Canistershot: melon seed
 This projectile consists of several smaller projectiles which will be fired at once with a large spread. It turns the cannon in a giant shotgun with devastating effect on unarmored targets. It has no effect on blocks.
 
