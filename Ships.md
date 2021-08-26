@@ -32,6 +32,8 @@ Release
 
 This sign will release any craft piloted by the player when right clicked. However, be aware that if a craft released by this method will not check for any blocks merging with it, and as such, it is possible to accidentally merge a craft with adjacent blocks if not careful.
 
+The command `/release` will also release your ship.
+
 #### Movement Signs:
 
 ##### Cruise:
@@ -41,6 +43,8 @@ Cruise: OFF
 
 This sign moves the craft in the direction it is facing by an increment of `cruiseSkipBlocks`, which is configured in the .craft file. This type of movement sign must be placed on a wall, and the craft will move in the direction of the wall that it is placed against. It is recommended to only allow these to move forwards, as it can be used to jump in any direction.
 
+The command `/cruise` also allows for this and other directional options, instead of using signs. 
+
 
 ##### Helm:
 `
@@ -49,6 +53,7 @@ This sign moves the craft in the direction it is facing by an increment of `crui
 
 This sign will turn the craft either left or right, depending on whether it is left clicked or right clicked. If the configuration option `rotateAtMidpoint` is set to true, the craft will rotate about the center of the craft. Otherwise, the craft will rotate about the [Helm] sign that is clicked.
 
+To rotate the ship, you can also use the `/rotate` command.
 
 ##### Ascend/Descend:
 `
@@ -70,21 +75,13 @@ Rmove:
 
 The second line will specify the movement in the format X,Y,Z where X is the number of blocks to move left (negative) or right (positive), Y is the number of blocks to move down (negative) or up (positive), and Z is the number of blocks to move backwards (negative) or forwards (positive), For example, specifying 1,-2,3 would move the craft 1 block to the left, 2 blocks down, and 3 blocks forwards. The direction of the move is interpreted from the sign's orientation. This sign must be placed on the side of a block. To prevent abuse, this is typically limited by the maxStaticMove setting in the .craft file. Also this sign will not function unless canStaticMove is set to true in the .craft file. Using these signs it is possible to make a craft that can be controlled with no pilot tool.
 
-
-
-
-
-To rotate the ship, you can use the /rotate command or use the [Helm] sign. Please note: The sign must be placed on the ship. Right clicking and left clicking the sign will rotate the ship in the respective orientation to your click.
-
+## Combat
 Ships can also have [Cannons](https://github.com/FlameLeviathan/Chivalry/wiki/What-To-Know#cannons) on them! They require you to place a sign on the cannon to ensure that the cannons function properly while on the ship. Failing to place a sign on the cannon could break both the cannon and your ship, so please be careful of this.
-
-Each ship has maximum and minimum blocks required to build them. They also have limits imposed on what blocks can and cannot be on them. For instance, only two chests may be on an Airskiff. Please read over the linked documentation above to ensure you are utilizing your ship to its fullest!
 
 Each Airship can be sunk if a certain amount of damage is taken. At this point the ship will begin to sink and is unable to be recovered.
 
 Just as a ship is able to sink, it can be repaired. <ADD MORE DETAILS>
 
-These ships are 100% Vanilla and require no mods to use or enjoy. They are powered by the Movecraft plugin. If you wish to explore the plugins and what possibilities could be found by using them on Chivalry, look at the pages above and the officially linked plugin page.
 
 # Airskiff
 # Airship
