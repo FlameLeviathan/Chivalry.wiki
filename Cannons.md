@@ -54,4 +54,8 @@ This projectile is more advanced than the 'classic' cannonball. After impact thi
 This is a demonstrator for the teleporting features of cannons. There are two possibilities available: teleporter, observer. The teleporter will teleporter you to the impact of the projectile, while the observer will show you the impact and then teleports you back to the cannon. However you are vulnerable in that time. So be careful.
 
 ## Fireworks: rocket
-The firework projectile has 4 different design files (firework1.yml - firework4.yml). The firework1 projectile is loaded with simple gunpowder paper rocket ('401:0'). The projectile will explode after a fuse time of 1s and a firework effect will be created on the impact location. Further several new firework2 projectiles are spawned. The velocity and amount is given by the firework2 projectile file. This projectile will then spawn firework3 and firework4.
+The firework projectile has 4 different design files (firework1.yml - firework4.yml). The firework1 projectile is loaded with simple gunpowder paper rocket ('401:0'). The projectile will explode after a fuse time of 1s and a firework effect will be created on the impact location. Further several new firework projectiles are spawned.
+
+# Further Info
+A video on this resource can be found below. Please note, not all features show in the video are available for use on Chivalry.
+https://www.youtube.com/watch?v=g-boSAAQFB0
