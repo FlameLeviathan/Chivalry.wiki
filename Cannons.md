@@ -11,7 +11,7 @@ Lets check how the default designs look like:
 Three blocks wool, 2 buttons on each side of the barrel and a torch, to fire the cannon.
 
 Design for a classic cannon with some redstone:
-(Note, Redstone not required for functionality)
+(Note, Redstone and chest not required for functionality)
 ![Classic Cannon with redstone automation](https://media.forgecdn.net/attachments/138/391/2013-03-31_15.28.54.png)
 
 # Operating a cannon
