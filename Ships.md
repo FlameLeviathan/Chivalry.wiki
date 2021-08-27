@@ -323,7 +323,7 @@ vertCruiseSkipBlocks: 3
 collisionExplosion: 0.0
 detectionMultiplier: 10.0
 underwaterDetectionMultiplier: 1.0
-speed: 1.0
+speed: 5.0
 cruiseSkipBlocks: 4
 cruiseSpeed: 0.5
 fuelBurnRate: 2.0
