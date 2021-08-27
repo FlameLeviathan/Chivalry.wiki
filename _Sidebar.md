@@ -17,7 +17,7 @@
 
 # Combat
 * [Cannons](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons)
-* [Seiges](https://github.com/FlameLeviathan/Chivalry/wiki/Seiges)
+* [Sieges](https://github.com/FlameLeviathan/Chivalry/wiki/Seiges)
 
 # Kingdoms
 * [Overview](https://github.com/FlameLeviathan/Chivalry/wiki/Kingdoms)
