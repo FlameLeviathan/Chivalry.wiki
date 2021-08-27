@@ -36,12 +36,12 @@
 # Economy
 
 # Islands
-* Overview
-* How does it work?
-* Biomes
-* Structures
-* Mob Spawning
-* Other Features
+* [Overview](https://github.com/FlameLeviathan/Chivalry/wiki/Islands#Overview)
+* [How Does It Work?](https://github.com/FlameLeviathan/Chivalry/wiki/Islands#How-Does-It-Work)
+* [Biomes](https://github.com/FlameLeviathan/Chivalry/wiki/Islands#Biomes)
+* [Structures](https://github.com/FlameLeviathan/Chivalry/wiki/Islands#Structures)
+* [Mob Spawning](https://github.com/FlameLeviathan/Chivalry/wiki/Islands#MobSpawning)
+* [Other Features](https://github.com/FlameLeviathan/Chivalry/wiki/Islands#Other-Features)
 
 # Skills
 * [Overview](https://github.com/FlameLeviathan/Chivalry/wiki/Skills#Overview)
