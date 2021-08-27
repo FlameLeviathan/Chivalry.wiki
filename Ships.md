@@ -182,14 +182,14 @@ collisionExplosion: 0.0
 fuelBurnRate: 1.0
 explodeOnCrash: 2.0
 sinkSpeed: 3.0
-overallSinkPercent: 97.0
+overallSinkPercent: 85.0 #if the craft drops below that percent of its total blocks, then it will begin to sink.
 detectionMultiplier: 20.0
 underwaterDetectionMultiplier: 2.0
 smokeOnSink: 1
 keepMovingOnSink: true
 speed: 50.0
 tryNudge: false
-sinkPercent: 99.0
+sinkPercent: 85.0 #if the craft drops below that percent of its required flyblocks, then it will begin to sink.
 flyblocks:
     "#wool": #wool represents lift
         - 50.0
@@ -327,8 +327,8 @@ speed: 1.0
 cruiseSkipBlocks: 4
 cruiseSpeed: 0.5
 fuelBurnRate: 2.0
-sinkPercent: 99.0
-overallSinkPercent: 60.0
+sinkPercent: 85.0 #if the craft drops below that percent of its required flyblocks, then it will begin to sink.
+overallSinkPercent: 60.0 #if the craft drops below that percent of its Total blocks, then it will begin to sink.
 tryNudge: false
 canStaticMove: true
 maxStaticMove: 2
