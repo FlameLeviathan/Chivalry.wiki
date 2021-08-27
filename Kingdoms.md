@@ -4,7 +4,6 @@ Each kingdom has its own [resource points](https://github.com/CryptoMorin/Kingdo
 Kingdoms can create or join [nations](https://github.com/CryptoMorin/KingdomsX/wiki/Introduction#nations). They have their own tax equations that can be changed when collecting taxes from the members. If a kingdom doesn't have enough money in the bank to pay server taxes, it'll be disbanded.
 New kingdom don't need to pay taxes for a few days.\
 You can rename your kingdom and set a lore for it using [/k rename](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#rename) and [/k rename](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#lore) commands. This will be displayed when a player moves to your land as a title, which is called **land indicators**.
-Kingdom name and lore options can be modified in config.yml **kingdom-name** and **kingdom-lore** sections.
 
 ### Land
 Basically a [chunk](https://minecraft.fandom.com/wiki/Chunk) is a land. Lands can be claimed by kingdoms to protect their chests, place turrets and structures. You can claim a land using the [/k claim](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-claim) command. There are other advanced claiming commands that make this process way easier. The easiest way is to claim chunks from the map [/k map](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-map)\
@@ -24,9 +23,8 @@ Some items are blacklisted from converting to avoid mistakes and cheating. They'
 
 You can get **one** resource point for every **5 non-special items** you put in the converter. Special items such as emeralds, diamonds, gold, irons and etc... give a specific amount of resource points **per item**.
 
-All of these behaviours can be changed in `config.yml` -> `resource-points` section.
 
-Other than resource points, kingdoms uses the money economy system (if available) for kingdom/nation creation, taxes, claiming a land etc. This economy system comes from any plugin that supports [Vault](https://www.spigotmc.org/resources/34315/). Plugins like [EssentialsX](https://www.spigotmc.org/resources/9089/) or [CMI](https://www.spigotmc.org/resources/3742/) (CMI provides their own Vault version) support Vault.
+Other than resource points, kingdoms uses the money economy system (if available) for kingdom/nation creation, taxes, claiming a land etc.
 
 
 #### Powerups
@@ -35,15 +33,13 @@ Regeneration boost only works for eating regeneration, not any other regeneratio
 
 
 #### Might
-Kingdom and nation ranks are determined by their might (/k top and /k nation top). Might equations can be found in `config.yml` -> `top-kingdoms` or `top-nations` -> `might`\
-The default equation has resource points and the member count as its main factors. It's recommended to use `+` operator to keep this number low.\
-When taxes are being collected (during the daily-checks-interval), the top 10 kingdoms and nations will be rewarded with money and resource points. You can change the top and reward amounts in `config.yml` -> `top-kingdoms` or `top-nations` -> `rewards`
+Kingdom and nation ranks are determined by their might (/k top and /k nation top). 
+The default equation has resource points and the member count as its main factors. The top 10 kingdoms and nations will be rewarded with money and resource points.
 
 #### Nexus
 A nexus block is a [structure](https://github.com/CryptoMorin/KingdomsX/wiki/Mechanics#structure) that is the most important thing in your kingdom. These are some kind of "virtual" structures, meaning they don't have an item, they won't drop an item when broken, can be placed as many times as you want using [/k nexus](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-nexus-open) command and they will be removed automatically once a land is unclaimed or invaded.\
 Almost everything in your kingdom can be accessed and modified from your nexus such as ranks, upgrades, turret and structure shops, member list and etc...\
 If another non-ally kingdom mines your nexus, it'll take a certain amount of resource points from your kingdom, so it's important to cover your nexus properly.
-Nexus settings can be changed from `config.yml` -> `nexus`. There are also some options in **invasions.yml** that can change the invasion behaviour after a nexus land is invaded.
 
 #### Relations
 In Kingdoms you can have the following relationship with another kingdom:
@@ -53,7 +49,7 @@ In Kingdoms you can have the following relationship with another kingdom:
 * **Ally:** You're allies with this kingdom.
 * **Enemy:** You're enemies with this kingdom.
 
-If you're in the same nation with a kingdom, you can still have an individual relationship with them. You can change this behaviour by changing `prioritize-kingdom-relations` and `allow-relations-between-nation-kingdoms` in relations.yml
+If you're in the same nation with a kingdom, you can still have an individual relationship with them.
 
 Each relation has certain **attributes** that can change how kingdoms can interact with each other. Kingdoms can also have custom relation attributes. You can manage your kingdom's relation attribute by going to your nexus settings.\
 One important thing to know is that the relation settings only apply to the kingdom itself, it won't change for other kingdoms that have a relationship with the kingdom. For example if you have `ceasefire` attribute off for allies, but your allies have it on, you can attack any of your ally members, but they cannot fight back until they disable that attribute for allies as well.
@@ -73,7 +69,6 @@ This name must be unique per kingdom, without spaces or special characters (even
 A nation is a group of kingdoms that share the same relation attributes. They're made as a replacement for kingdom relations, however having a relation with another kingdom outside of the nation is still possible. Nations are quite similar to kingdoms except they don't have any upgrades.
 The kingdom that created the nation, is called the **capital**. The king of the capital is the king of the nation.\
 Nation taxes are collected after player taxes are collected for each kingdom. If a nation cannot pay the taxes after it collected the taxes from each kingdom, it'll be disbanded.\
-Nations use the same options as kingdoms option for almost 70% of the settings in configs.
 
 Benefits of joining a nation:
 * Increased max lands.
@@ -97,8 +92,8 @@ In order to access these lands, you have the invade all the claimed nation lands
 <br>
 
 ### Taxes
-Taxes are collected every 24hrs (real world time) by default from kingdom/nation bank. This can be changed in `config.yml` -> `daily-checks-interval` You cannot use resource points as the tax since players can't save resource points.
-New kingdoms, members and nations are excluded from paying taxes for the first few days by default. This can be changed in `config.yml` -> `tax` -> `kingdom/nation` -> `age`
+Taxes are collected every 24hrs (real world time) by default from kingdom/nation bank. You cannot use resource points as the tax since players can't save resource points.
+New kingdoms, members and nations are excluded from paying taxes for the first few days by default. 
 Kingdoms and nations can also set their own tax equation from their nexus settings.\
 You can also perform a manual daily check using [/k admin dailycheck](https://github.com/CryptoMorin/KingdomsX/wiki/Commands#k-admin-dailycheck) command.\
 This is a tree showing how the overall tax collection process works. Note that the age restrictions are not shown in this tree.
