@@ -49,11 +49,11 @@ Any cannons built on a ship must have a sign placed on them.
 Before a cannon can be fired, it must be primed by right clicking it with a stick 10 times. You can then proceed to load gunpowder, and a projectile. Then you must tamp the projectile twice by right clicking the cannon with a stick. To fire you then right click the fuse of the cannon (torch)
 
 Each cannon can only fire one projectile at a time. The projectiles and their information are given below:
-[Canistershot](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#canistershot-melon-seed)
-[Cannonball](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#classic-cannonball-cobblestone)
-[Bunker Buster (Hardened Cannonball)](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#bunker-buster-hardened-cannonball-diamond)
-[Teleporter](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#teleporting-enderpearl)
-[Cluster Bomb](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#clusterbomb-tnt)
+[Canistershot](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#canistershot-melon-seed),
+[Cannonball](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#classic-cannonball-cobblestone),
+[Bunker Buster (Hardened Cannonball)](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#bunker-buster-hardened-cannonball-diamond),
+[Teleporter](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#teleporting-enderpearl),
+[Cluster Bomb](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#clusterbomb-tnt),
 [Fireworks](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons#fireworks-rocket)
 
 Auto Aiming and firing are possible with cannons, please see the [Official Wiki Page](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons).
