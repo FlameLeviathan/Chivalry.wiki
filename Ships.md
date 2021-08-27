@@ -317,8 +317,8 @@ forbiddenBlocks:
 canCruise: true
 rotateAtMidpoint: true
 canFly: true
-maxHeightLimit: 135
-maxHeightAboveGround: 50
+maxHeightLimit: 256
+maxHeightAboveGround: 256
 vertCruiseSkipBlocks: 3
 collisionExplosion: 0.0
 detectionMultiplier: 10.0
@@ -327,8 +327,8 @@ speed: 1.0
 cruiseSkipBlocks: 4
 cruiseSpeed: 0.5
 fuelBurnRate: 2.0
-sinkPercent: 85.0 #if the craft drops below that percent of its required flyblocks, then it will begin to sink.
-overallSinkPercent: 60.0 #if the craft drops below that percent of its Total blocks, then it will begin to sink.
+sinkPercent: 85.0
+overallSinkPercent: 60.0
 tryNudge: false
 canStaticMove: true
 maxStaticMove: 2
@@ -343,6 +343,151 @@ flyblocks:
     "#chests": # limit chests to make big airships important for merchant missions
         - 0.0
         - 1.0
+    [dispenser,hopper,dropper]: # dispensers and hoppers can be used for inventory too, so limit them as well
+        - 0.0
+        - 2.0
+    furnace: # Furnaces for cargo? really guys?
+        - 0.0
+        - N50
+    "#anvil": # anvils are OP armor, so limit it
+        - 0.0
+        - 1.0
+    obsidian: # so is obsidian
+        - 0.0
+        - 1.0
+    water: # so is water
+        - 0.0
+        - 1.0
+```
+## Cargoship
+Below is the configuration of Airships:
+```name: Cargoship
+maxSize: 10000
+minSize: 1000
+allowedBlocks: 
+    - "#planks"
+    - water
+    - lava
+    - "#logs"
+    - "#glass"
+    - lapis_block
+    - note_block
+    - "#beds"
+    - sticky_piston
+    - piston
+    - piston_head
+    - "#wool"
+    - gold_block
+    - iron_block
+    - "#slabs"
+    - bricks
+    - bookshelf
+    - torch
+    - fire
+    - "#stairs"
+    - "#chests"
+    - redstone_wire
+    - diamond_block
+    - crafting_table
+    - furnace
+    - blast_furnace
+    - smoker
+    - "#signs"
+    - "#doors"
+    - ladder
+    - lever
+    - "#pressure_plates"
+    - redstone_torch
+    - redstone_wall_torch
+    - "#buttons"
+    - clay
+    - "#fences"
+    - netherrack
+    - glowstone
+    - cake
+    - repeater
+    - "#trapdoors"
+    - "#stone_bricks"
+    - iron_bars
+    - "#fence_gates"
+    - nether_brick
+    - enchanting_table
+    - brewing_stand
+    - cauldron
+    - end_stone
+    - dragon_egg
+    - redstone_lamp
+    - ender_chest
+    - tripwire_hook
+    - tripwire
+    - emerald_block
+    - beacon
+    - "#walls"
+    - flower_pot
+    - "#heads"
+    - "#anvil"
+    - comparator
+    - daylight_detector
+    - redstone_block
+    - hopper
+    - quartz_block
+    - chiseled_quartz_block
+    - quartz_pillar
+    - smooth_quartz
+    - activator_rail
+    - dropper
+    - "#terracotta"
+    - "#concrete"
+    - slime_block
+    - "#carpets"
+    - coal_block
+    - end_stone_bricks
+    - smooth_stone
+    - bell
+    - cartography_table
+    - composter
+    - fletching_table
+    - grindstone
+    - lantern
+    - lectern
+    - loom
+    - smithing_table
+    - stonecutter
+
+forbiddenBlocks:
+    - piston_head
+    - stone_button
+    - dispenser
+
+canCruise: true
+rotateAtMidpoint: true
+canFly: true
+maxHeightLimit: 256
+maxHeightAboveGround: 256
+vertCruiseSkipBlocks: 3
+collisionExplosion: 0.0
+detectionMultiplier: 10.0
+underwaterDetectionMultiplier: 1.0
+speed: 2.0
+cruiseSkipBlocks: 4
+cruiseSpeed: 0.5
+fuelBurnRate: 2.0
+sinkPercent: 85.0
+overallSinkPercent: 60.0
+tryNudge: false
+canStaticMove: true
+maxStaticMove: 2
+moveblocks:
+    redstone_block: # redstone represents engines
+        - 10.0
+        - 100.0
+flyblocks:
+    "#wool": #wool represents lift
+        - 50.0
+        - 100.0
+    "#chests": # limit chests to make big airships important for merchant missions
+        - 0.0
+        - 15.0
     [dispenser,hopper,dropper]: # dispensers and hoppers can be used for inventory too, so limit them as well
         - 0.0
         - 2.0
