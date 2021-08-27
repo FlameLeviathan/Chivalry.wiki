@@ -29,7 +29,7 @@
 
 # Discord rules:
 1. Refrain from disrespecting others and/or flaming.
-2. Keep chat in the respective channels (i.e. no general chat in #ideachannel)
+2. Keep chat in the respective channels (i.e. no general chat in #💡idea-channel)
 3. No swearing or foul language.
 4. Please talk only in English
 5. Staff reserve the right to levy any punishment seen fit to the situation.
