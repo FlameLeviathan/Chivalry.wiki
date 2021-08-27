@@ -2,6 +2,10 @@
 * [Home](https://github.com/FlameLeviathan/Chivalry/wiki)
 * [FAQ](https://github.com/FlameLeviathan/Chivalry/wiki/Frequently-Asked-Questions)
 * [Rules](https://github.com/FlameLeviathan/Chivalry/wiki/Rules)
+** [Server Rules](https://github.com/FlameLeviathan/Chivalry/wiki/Rules#Server-Rules)
+*** [Player Rules](https://github.com/FlameLeviathan/Chivalry/wiki/Rules#Player-Rules)
+*** [Staff Rules](https://github.com/FlameLeviathan/Chivalry/wiki/Rules#Staff-Rules)
+** [Discord Rules](https://github.com/FlameLeviathan/Chivalry/wiki/Rules#Discord-Rules)
 
 # Getting Started
 * [What to Know](https://github.com/FlameLeviathan/Chivalry/wiki/What-To-Know)
@@ -10,6 +14,7 @@
 * [Overview](https://github.com/FlameLeviathan/Chivalry/wiki/Ships)
 * [Airskiff](https://github.com/FlameLeviathan/Chivalry/wiki/Ships#Airskiff)
 * [Airship](https://github.com/FlameLeviathan/Chivalry/wiki/Ships#Airship)
+* [Cargoship](https://github.com/FlameLeviathan/Chivalry/wiki/Ships#Cargoship)
 
 # Combat
 * [Cannons](https://github.com/FlameLeviathan/Chivalry/wiki/Cannons)
