@@ -31,6 +31,5 @@
 * [Ranks](https://github.com/FlameLeviathan/Chivalry/wiki/Kingdoms#Ranks)
 * [Nations](https://github.com/FlameLeviathan/Chivalry/wiki/Kingdoms#Nations)
 * [Taxes](https://github.com/FlameLeviathan/Chivalry/wiki/Kingdoms#Taxes)
-## Commands
 * [Player Commands](https://github.com/FlameLeviathan/Chivalry/wiki/Kingdoms#Player)
 
