@@ -33,3 +33,20 @@
 * [Taxes](https://github.com/FlameLeviathan/Chivalry/wiki/Kingdoms#Taxes)
 * [Player Commands](https://github.com/FlameLeviathan/Chivalry/wiki/Kingdoms#Player)
 
+#Economy
+
+#Islands
+* Overview
+* How does it work?
+* Biomes
+* Structures
+* Mob Spawning
+* Other Features
+
+#Skills
+* [Overview](https://github.com/FlameLeviathan/Chivalry/wiki/Skills#Overview)
+* [Stats](https://github.com/FlameLeviathan/Chivalry/wiki/Skills#Stats)
+* [Mana Abilities](https://github.com/FlameLeviathan/Chivalry/wiki/Skills#Mana-Abilities)
+
+#Races
+
