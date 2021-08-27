@@ -1,9 +1,8 @@
 # Ships Overview
 Airships are the main way to travel in the overworld. They are not too complicated and can take many shapes and forms. The opportunities are endless and open for you to design as you please! This is all achieved through the Movecraft plugin. 
 
-There are currently two options for Airships:
-[Airskiff](#Airskiff), and
-[Airship](#Airship)
+There are currently three options for Airships:
+[Airskiff](#Airskiff), [Airship](#Airship), and [Cargoship](#Cargoship)
 
 ## Making a ship
 In order to construct a ship, you must meet some base requirements. Those requirements are outlined below per ship. Each ship will require a certain number of engines (Redstone Blocks), Fuel, Lift blocks (such as wool) and can only be a certain number of blocks. Once you have constructed your ship, You must then place a sign on the ship that has the top line with the name of the ship. <INSERT EXAMPLE PHOTO BELOW>
