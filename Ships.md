@@ -5,7 +5,7 @@ There are currently three options for Airships:
 [Airskiff](#Airskiff), [Airship](#Airship), and [Cargoship](#Cargoship)
 
 ## Making a ship
-In order to construct a ship, you must meet some base requirements. Those requirements are outlined below per ship. Each ship will require a certain number of engines (Redstone Blocks), Fuel, Lift blocks (such as wool) and can only be a certain number of blocks. Once you have constructed your ship, You must then place a sign on the ship that has the top line with the name of the ship. <INSERT EXAMPLE PHOTO BELOW>
+In order to construct a ship, you must meet some base requirements. Those requirements are outlined below per ship. Each ship will require a certain number of engines (Redstone Blocks), Fuel, Lift blocks (such as wool) and can only be a certain number of blocks. Once you have constructed your ship, You must then place a sign on the ship that has the top line with the type of the ship: for instance `Airship`. <INSERT EXAMPLE PHOTO BELOW>
 
 The ships require Redstone blocks to function which act as their engines of sorts. To power these engines, a furnace must be placed on the ship and have an acceptable power source inside. These power sources include: **Coal, Coal Blocks**
 
