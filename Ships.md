@@ -22,7 +22,7 @@ Control signs are signs merged to a craft which affect either the behaviour of t
 <Type Of Craft>
 `
 
-This sign allows a player to pilot a craft by right clicking the sign with an empty hand, rather than typing /pilot <Type of Craft>. The first line of the sign must be the type `name` of the ship that is constructed or desired. While this is all that is necessary for the sign to work, it is customary to name the craft and/or the owner
+This sign allows a player to pilot a craft by right clicking the sign with an empty hand, rather than typing /pilot <Type of Craft>. The first line of the sign must be the type `type` of the ship that is constructed or desired. While this is all that is necessary for the sign to work, it is customary to name the craft and/or the owner
 
 ##### Release:
 `
