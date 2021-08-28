@@ -1,7 +1,8 @@
 # TODO
-Ship Stick Flying
-Adding new blocks requires repiloting the ship
-AA Director
+* Ship Stick Flying
+* Adding new blocks requires repiloting the ship
+* AA Director
+* Update ship configs
 
 # Ships Overview
 Airships are the main way to travel in the overworld. They are not too complicated and can take many shapes and forms. The opportunities are endless and open for you to design as you please! This is all achieved through the Movecraft plugin. 
