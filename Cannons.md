@@ -4,11 +4,11 @@ However wiring a cannon with redstone allows you to fire from a distance, or set
 
 Chests are important for auto reloading and will transfer gunpowder and a projectile to the cannon before firing. A cannon can auto reload when fired with redstone (needs cannon design: autoreloadRedstone) or when fired by a player (shift+right click the torch).
 
-Signs makes cannons moveable and can therefore be on a ship. Chest and Signs share the same id in the schematic design and can be placed on several different locations on the barrel.
-Lets check how the default designs look:
+Signs makes cannons moveable and can therefore be on a ship. When placing the sign, ensure the cannon is properly made, and then place the sign - no text is needed, it will be auto-generated for you. Chest and Signs share the same id in the schematic design and can be placed on several different locations on the barrel.
+Lets check what the default designs look like:
 
 ## Classic
-Three blocks of wool, 2 buttons on each side of the barrel and a torch, to fire the cannon.
+Three blocks of wool, 2 buttons on each side of the barrel and a torch, to fire the cannon. (Note: The cannon fires AWAY from the torch, so orient your cannon properly!)
 
 Design for a classic cannon with some redstone:
 (Note, Redstone and chest not required for functionality)
