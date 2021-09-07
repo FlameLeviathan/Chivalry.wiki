@@ -8,7 +8,7 @@ Signs makes cannons moveable and can therefore be on a ship. When placing the si
 Lets check what the default designs look like:
 
 ## Classic
-Three blocks of wool, 2 buttons on each side of the barrel and a torch, to fire the cannon. (Note: The cannon fires AWAY from the torch, so orient your cannon properly!)
+Three blocks of wool, 2 buttons on each side of the barrel and a torch on top, to fire the cannon. (Note: The cannon fires AWAY from the torch, so orient your cannon properly!)
 
 Design for a classic cannon with some redstone:
 (Note, Redstone and chest not required for functionality)
