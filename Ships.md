@@ -18,10 +18,10 @@ Ships can be repaired if they are damaged. However it will require the blocks ne
 
 ### Signs
 The sign to repair your ship is as follows
-`
+```
 Repair:
 <Ship name>
-`
+```
 Please note that you should only have one ship with that name saved as a repair or schematic file. So make sure the name is unique!
 
 Then when piloting the ship, left click the sign. This will save your ship to a file for your player. When your ship is saved, a schematic is saved to your player file and can be used later for ship construction at the ship barge.
