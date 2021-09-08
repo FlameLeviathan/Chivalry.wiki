@@ -1,11 +1,6 @@
 # TODO
-* Ship Stick Flying
-* Adding new blocks requires repiloting the ship
 * AA Director
 * Update ship configs
-* Ship Disabled Message
-* Repair Signs and Schematics
-* Commands over signs
 
 # Ships Overview
 Airships are the main way to travel in the overworld. They are not too complicated and can take many shapes and forms. The opportunities are endless and open for you to design as you please! This is all achieved through the Movecraft plugin. 
@@ -17,6 +12,20 @@ There are currently three options for Airships:
 In order to construct a ship, you must meet some base requirements. Those requirements are outlined below per ship. Each ship will require a certain number of engines (Redstone Blocks), Fuel, Lift blocks (such as wool) and can only be a certain number of blocks. Once you have constructed your ship, You must then place a sign on the ship that has the top line with the type of the ship: for instance `Airship`. <INSERT EXAMPLE PHOTO BELOW>
 
 The ships require Redstone blocks to function which act as their engines of sorts. To power these engines, a furnace must be placed on the ship and have an acceptable power source inside. These power sources include: **Coal, Coal Blocks**
+
+## Saving and repairing a ship
+Ships can be repaired if they are damaged. However it will require the blocks needed to repair the ship, and a repair cost fee. The same signs used to repair a ship, are used to save your ship as a schematic that you can use later. This allows for you to make copies of your ships should you have the resources. The guide for that is still being written.
+
+### Signs
+The sign to repair your ship is as follows
+`Repair:\n
+<Ship name>`
+Please note that you should only have one ship with that name saved as a repair or schematic file. So make sure the name is unique!
+
+Then when piloting the ship, left click the sign. This will save your ship to a file for your player. When your ship is saved, a schematic is saved to your player file and can be used later for ship construction at the ship barge.
+
+### Repairing the ship
+When the ship is damaged, you can right click the same repair sign to repair the ship. It will outline what resources you need and the costs of repairing.
 
 ## Piloting
 To pilot the ship, many options exist. It is recommended to use the stick piloting method as it is more freeing and enjoyable.
@@ -82,6 +91,25 @@ Rmove:
 `
 
 The second line will specify the movement in the format X,Y,Z where X is the number of blocks to move left (negative) or right (positive), Y is the number of blocks to move down (negative) or up (positive), and Z is the number of blocks to move backwards (negative) or forwards (positive), For example, specifying 1,-2,3 would move the craft 1 block to the left, 2 blocks down, and 3 blocks forwards. The direction of the move is interpreted from the sign's orientation. This sign must be placed on the side of a block. To prevent abuse, this is typically limited by the maxStaticMove setting. Also this sign will not function unless canStaticMove is set to true in the configuration of the ship type. Using these signs it is possible to make a craft that can be controlled with no pilot tool.
+
+### Control Alternatives
+#### Pilot Commands
+When on a ship you can run `/pilot <ship type>` to bypass the need for a sign.
+
+`/rotate <direction` will rotate your ship in the direction that you specified
+
+#### Pilot Stick
+When piloting a ship, you can use a stick in your hand a a pilot tool. When flying a ship, simply look in the direction you wish to fly and right click the stick. You can hold right click on the stick to simply just fly in the direction you are looking.
+
+### Issues when piloting
+#### Craft Disabled Message
+This message means that you do not have enough engines (redstone blocks) on your ship. Please ensure you are meeting the % amount of engines for your respective craft.
+
+#### Block in the path of flight
+This means - quite literally - that there is a block that is preventing your aircraft from moving in that direction. If you placed a block while piloting a ship, re-pilot the ship to add the new block(s) to your ship!
+
+#### Not enough fly block
+This means you are missing a specific block required to fly - typically the engine listed above. However you may also need more wool. The wool can be any color regardless of the game saying white_wool. It simply is generalizing the wool type for your understanding but does not require white wool.
 
 ## Combat
 Ships can also have [Cannons](https://github.com/FlameLeviathan/Chivalry/wiki/What-To-Know#cannons) on them! They require you to place a sign on the cannon to ensure that the cannons function properly while on the ship. Failing to place a sign on the cannon could break both the cannon and your ship, so please be careful of this.
