@@ -1,17 +1,25 @@
 # TODO
 * AA Director
-* Update ship configs
 
 # Ships Overview
 Airships are the main way to travel in the overworld. They are not too complicated and can take many shapes and forms. The opportunities are endless and open for you to design as you please! This is all achieved through the Movecraft plugin. 
 
-There are currently three options for Airships:
-[Airskiff](#Airskiff), [Airship](#Airship), and [Cargoship](#Cargoship)
+There are currently four options for Airships:
+[Airskiff](#Airskiff), [Airship](#Airship), [BigAirship](#BigAirship), and [Cargoship](#Cargoship)
 
 ## Making a ship
 In order to construct a ship, you must meet some base requirements. Those requirements are outlined below per ship. Each ship will require a certain number of engines (Redstone Blocks), Fuel, Lift blocks (such as wool) and can only be a certain number of blocks. Once you have constructed your ship, You must then place a sign on the ship that has the top line with the type of the ship: for instance `Airship`. <INSERT EXAMPLE PHOTO BELOW>
 
 The ships require Redstone blocks to function which act as their engines of sorts. To power these engines, a furnace must be placed on the ship and have an acceptable power source inside. These power sources include: **Coal, Coal Blocks**
+
+## Combat
+Ships can also have [Cannons](https://github.com/FlameLeviathan/Chivalry/wiki/What-To-Know#cannons) on them! They require you to place a sign on the cannon to ensure that the cannons function properly while on the ship. Failing to place a sign on the cannon could break both the cannon and your ship, so please be careful of this.
+
+## Sinking a ship
+Each Airship can be sunk if a certain amount of damage is taken. At this point the ship will begin to sink and is unable to be recovered.
+When looking at the configuration of ships below keep in mind
+`sinkPercent` is if the craft drops below that percent of its required flyblocks, then the ship will begin to sink.
+`overallSinkPercent` is if the craft drops below that percent of its total blocks, then it will begin to sink.
 
 ## Saving and repairing a ship
 Ships can be repaired if they are damaged. However it will require the blocks needed to repair the ship, and a repair cost fee. The same signs used to repair a ship, are used to save your ship as a schematic that you can use later. This allows for you to make copies of your ships should you have the resources. The guide for that is still being written.
@@ -113,15 +121,6 @@ This means - quite literally - that there is a block that is preventing your air
 #### Not enough fly block
 This means you are missing a specific block required to fly - typically the engine listed above. However you may also need more wool. The wool can be any color regardless of the game saying white_wool. It simply is generalizing the wool type for your understanding but does not require white wool.
 
-## Combat
-Ships can also have [Cannons](https://github.com/FlameLeviathan/Chivalry/wiki/What-To-Know#cannons) on them! They require you to place a sign on the cannon to ensure that the cannons function properly while on the ship. Failing to place a sign on the cannon could break both the cannon and your ship, so please be careful of this.
-
-Each Airship can be sunk if a certain amount of damage is taken. At this point the ship will begin to sink and is unable to be recovered.
-
-Just as a ship is able to sink, it can be repaired. <ADD MORE DETAILS>
-
-
-
 
 # Ship Types and stats
 Each ship has a different type name, size minimums and maximums. There are certain blocks that are allowed, and some that are not. You can find all the configuration of available ship types below. 
@@ -131,7 +130,7 @@ May this allow you to make the best ship for victory!
 Below is the configuration of an Airskiff:
 ```
 name: Airskiff
-maxSize: 900
+maxSize: 2000
 minSize: 10
 allowedBlocks:
     - "#planks"
@@ -141,7 +140,6 @@ allowedBlocks:
     - "#glass"
     - dispenser
     - note_block
-    - "#beds"
     - sticky_piston
     - piston
     - piston_head
@@ -205,10 +203,35 @@ allowedBlocks:
     - loom
     - smithing_table
     - stonecutter
+    - andesite
+    - polished_andesite
+    - "#banners"
+    - campfire
+    - hay_block
+    - prismarine
+    - prismarine_bricks
+    - dark_prismarine
+    - "#leaves"
+    - soul_lantern
+    - rail
+    - shroomlight
+    - chain
+    - glowstone
+    - diorite
+    - polished_diorite
+    - "#terracotta"
+    - "#concrete"
+    - wall_torch
+    - snow
+    - snow_block
+    - sea_lantern
 
 forbiddenBlocks:
     - piston_head
 
+moveEntities: true
+onlyMovePlayers: false
+useGravity: false
 canFly: true
 rotateAtMidpoint: true
 canCruise: true
@@ -220,14 +243,15 @@ collisionExplosion: 0.0
 fuelBurnRate: 1.0
 explodeOnCrash: 2.0
 sinkSpeed: 3.0
-overallSinkPercent: 85.0 #if the craft drops below that percent of its total blocks, then it will begin to sink.
 detectionMultiplier: 20.0
 underwaterDetectionMultiplier: 2.0
 smokeOnSink: 1
 keepMovingOnSink: true
-speed: 50.0
+allowCannonDirectorsSign: true
+speed: 10.0
 tryNudge: false
-sinkPercent: 85.0 #if the craft drops below that percent of its required flyblocks, then it will begin to sink.
+sinkPercent: 85.0
+overallSinkPercent: 85.0
 flyblocks:
     "#wool": #wool represents lift
         - 50.0
@@ -250,14 +274,15 @@ flyblocks:
     water: # so is water
         - 0.0
         - 1.0
+
 ```
 
 ## Airship
 Below is the configuration of Airships:
 ```
 name: Airship
-maxSize: 5000
-minSize: 1000
+maxSize: 7000
+minSize: 2000
 allowedBlocks: 
     - "#planks"
     - water
@@ -305,7 +330,7 @@ allowedBlocks:
     - "#stone_bricks"
     - iron_bars
     - "#fence_gates"
-    - nether_brick
+    - nether_bricks
     - enchanting_table
     - brewing_stand
     - cauldron
@@ -348,10 +373,35 @@ allowedBlocks:
     - loom
     - smithing_table
     - stonecutter
+    - andesite
+    - polished_andesite
+    - "#banners"
+    - campfire
+    - hay_block
+    - prismarine
+    - prismarine_bricks
+    - dark_prismarine
+    - "#leaves"
+    - soul_lantern
+    - rail
+    - shroomlight
+    - chain
+    - glowstone
+    - diorite
+    - polished_diorite
+    - wall_torch
+    - snow
+    - snow_block
+    - snow
+    - snow_block
+    - sea_lantern
 
 forbiddenBlocks:
     - piston_head
 
+moveEntities: true
+onlyMovePlayers: false
+useGravity: false
 canCruise: true
 rotateAtMidpoint: true
 canFly: true
@@ -398,9 +448,10 @@ flyblocks:
         - 1.0
 ```
 ## Cargoship
-Below is the configuration of Airships:
-```name: Cargoship
-maxSize: 10000
+Below is the configuration of Cargoships:
+```
+name: Cargoship
+maxSize: 20000
 minSize: 1000
 allowedBlocks: 
     - "#planks"
@@ -448,7 +499,7 @@ allowedBlocks:
     - "#stone_bricks"
     - iron_bars
     - "#fence_gates"
-    - nether_brick
+    - nether_bricks
     - enchanting_table
     - brewing_stand
     - cauldron
@@ -491,12 +542,36 @@ allowedBlocks:
     - loom
     - smithing_table
     - stonecutter
+    - andesite
+    - polished_andesite
+    - "#banners"
+    - campfire
+    - hay_block
+    - prismarine
+    - prismarine_bricks
+    - dark_prismarine
+    - "#leaves"
+    - soul_lantern
+    - rail
+    - shroomlight
+    - chain
+    - glowstone
+    - diorite
+    - polished_diorite
+    - wall_torch
+    - snow
+    - snow_block
+    - sea_lantern
+    - "#walls"
 
 forbiddenBlocks:
     - piston_head
     - stone_button
     - dispenser
 
+moveEntities: true
+onlyMovePlayers: false
+useGravity: false
 canCruise: true
 rotateAtMidpoint: true
 canFly: true
@@ -506,7 +581,7 @@ vertCruiseSkipBlocks: 3
 collisionExplosion: 0.0
 detectionMultiplier: 10.0
 underwaterDetectionMultiplier: 1.0
-speed: 2.0
+speed: 3.0
 cruiseSkipBlocks: 4
 cruiseSpeed: 0.5
 fuelBurnRate: 2.0
@@ -517,7 +592,7 @@ canStaticMove: true
 maxStaticMove: 2
 moveblocks:
     redstone_block: # redstone represents engines
-        - 10.0
+        - 1.0
         - 100.0
 flyblocks:
     "#wool": #wool represents lift
@@ -526,6 +601,171 @@ flyblocks:
     "#chests": # limit chests to make big airships important for merchant missions
         - 0.0
         - 15.0
+    [dispenser,hopper,dropper]: # dispensers and hoppers can be used for inventory too, so limit them as well
+        - 0.0
+        - 2.0
+    furnace: # Furnaces for cargo? really guys?
+        - 0.0
+        - N50
+    "#anvil": # anvils are OP armor, so limit it
+        - 0.0
+        - 1.0
+    obsidian: # so is obsidian
+        - 0.0
+        - 1.0
+    water: # so is water
+        - 0.0
+        - 1.0
+```
+
+## BigAirship
+Below is the configuration of BigAirships:
+```
+name: BigAirship
+maxSize: 20000
+minSize: 7000
+allowedBlocks:
+    - "#planks"
+    - water
+    - lava
+    - "#logs"
+    - "#glass"
+    - lapis_block
+    - dispenser
+    - note_block
+    - "#beds"
+    - sticky_piston
+    - piston
+    - piston_head
+    - "#wool"
+    - gold_block
+    - iron_block
+    - "#slabs"
+    - bricks
+    - bookshelf
+    - torch
+    - fire
+    - "#stairs"
+    - "#chests"
+    - redstone_wire
+    - diamond_block
+    - crafting_table
+    - furnace
+    - blast_furnace
+    - smoker
+    - "#signs"
+    - "#doors"
+    - ladder
+    - lever
+    - "#pressure_plates"
+    - redstone_torch
+    - redstone_wall_torch
+    - "#buttons"
+    - clay
+    - "#fences"
+    - netherrack
+    - glowstone
+    - cake
+    - repeater
+    - "#trapdoors"
+    - "#stone_bricks"
+    - iron_bars
+    - "#fence_gates"
+    - nether_bricks
+    - enchanting_table
+    - brewing_stand
+    - cauldron
+    - end_stone
+    - dragon_egg
+    - redstone_lamp
+    - ender_chest
+    - tripwire_hook
+    - tripwire
+    - emerald_block
+    - beacon
+    - "#walls"
+    - flower_pot
+    - "#heads"
+    - "#anvil"
+    - comparator
+    - daylight_detector
+    - redstone_block
+    - hopper
+    - quartz_block
+    - chiseled_quartz_block
+    - quartz_pillar
+    - smooth_quartz
+    - activator_rail
+    - dropper
+    - "#terracotta"
+    - "#concrete"
+    - slime_block
+    - "#carpets"
+    - coal_block
+    - end_stone_bricks
+    - smooth_stone
+    - bell
+    - cartography_table
+    - composter
+    - fletching_table
+    - grindstone
+    - lantern
+    - lectern
+    - loom
+    - smithing_table
+    - stonecutter
+    - andesite
+    - polished_andesite
+    - "#banners"
+    - campfire
+    - hay_block
+    - prismarine
+    - prismarine_bricks
+    - dark_prismarine
+    - "#leaves"
+    - soul_lantern
+    - rail
+    - shroomlight
+    - chain
+    - glowstone
+    - diorite
+    - polished_diorite
+    - wall_torch
+    - sea_lantern
+
+forbiddenBlocks:
+    - piston_head
+
+canCruise: true
+rotateAtMidpoint: true
+blockRemoteRotate: true
+canFly: true
+maxHeightLimit: 256
+maxHeightAboveGround: 256
+vertCruiseSkipBlocks: 4
+collisionExplosion: 0.0
+speed: 2.0
+detectionMultiplier: 10.0
+underwaterDetectionMultiplier: 1.0
+cruiseSkipBlocks: 12
+cruiseSpeed: 0.3
+fuelBurnRate: 4.0
+sinkPercent: 60.0
+overallSinkPercent: 20.0
+tryNudge: false
+canStaticMove: true
+maxStaticMove: 2
+moveblocks:
+    redstone_block: # redstone represents engines
+        - 1.0
+        - 100.0
+flyblocks:
+    "#wool": #wool represents lift
+        - 50.0
+        - 100.0
+    "#chests": # limit chests to make big airships important for merchant missions
+        - 0.0
+        - 1.0
     [dispenser,hopper,dropper]: # dispensers and hoppers can be used for inventory too, so limit them as well
         - 0.0
         - 2.0
